@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.edge.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "EntityMixin", "CameraMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
